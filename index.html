@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmosphere Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Font 'Outfit' -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Animation Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav">
+        <div class="logo">
+            <i class="fas fa-bolt"></i> Atmosphere
+        </div>
+        <div class="nav-extras">
+            <span id="live-clock">--:--</span>
+            <a href="https://github.com/Lakshyaveer-Rana" target="_blank" class="github-btn">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Glass Container -->
+    <div class="container">
+        
+        <!-- Search Section -->
+        <div class="search-box">
+            <i class="fas fa-location-dot"></i>
+            <input type="text" id="city-input" placeholder="Enter location (e.g. London)">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <!-- Error Message (Hidden by default) -->
+        <div class="not-found" id="error-message">
+            <img src="https://cdn-icons-png.flaticon.com/512/3815/3815320.png" alt="404">
+            <p>Location not found. Please try again.</p>
+        </div>
+
+        <!-- Weather Content -->
+        <div class="weather-box" id="weather-box">
+            
+            <!-- Date Header -->
+            <div class="header-info">
+                <p class="date" id="date">Loading...</p>
+            </div>
+            
+            <!-- Main Weather Icon & Temp -->
+            <div class="weather-main">
+                <img id="weather-img" src="https://openweathermap.org/img/wn/04d@4x.png" alt="Weather Icon">
+                <div>
+                    <p class="temperature" id="temperature">0<span>°C</span></p>
+                    <p class="description" id="description">--</p>
+                </div>
+            </div>
+            
+            <!-- Detailed Metrics Grid (6 Cards) -->
+            <div class="details-grid">
+                <!-- Card 1: Humidity -->
+                <div class="detail-card">
+                    <i class="fas fa-water"></i>
+                    <div>
+                        <p>Humidity</p>
+                        <span id="humidity">0%</span>
+                    </div>
+                </div>
+                
+                <!-- Card 2: Wind Speed -->
+                <div class="detail-card">
+                    <i class="fas fa-wind"></i>
+                    <div>
+                        <p>Wind</p>
+                        <span id="wind-speed">0 Km/h</span>
+                    </div>
+                </div>
+                
+                <!-- Card 3: Feels Like -->
+                <div class="detail-card">
+                    <i class="fas fa-temperature-high"></i>
+                    <div>
+                        <p>Feels Like</p>
+                        <span id="feels-like">0°C</span>
+                    </div>
+                </div>
+                
+                <!-- Card 4: Visibility -->
+                <div class="detail-card">
+                    <i class="fas fa-eye"></i>
+                    <div>
+                        <p>Visibility</p>
+                        <span id="visibility">0 Km</span>
+                    </div>
+                </div>
+                
+                <!-- Card 5: Pressure -->
+                <div class="detail-card">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <div>
+                        <p>Pressure</p>
+                        <span id="pressure">0 hPa</span>
+                    </div>
+                </div>
+                
+                <!-- Card 6: Sunset -->
+                <div class="detail-card">
+                    <i class="fas fa-sunset"></i>
+                    <div>
+                        <p>Sunset</p>
+                        <span id="sunset">00:00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- End Details Grid -->
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
